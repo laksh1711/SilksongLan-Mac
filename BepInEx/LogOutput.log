@@ -1,0 +1,81 @@
+[Error  :   BepInEx] Unable to start Unity log writer
+[Message:   BepInEx] BepInEx 5.4.23.3 - Hollow Knight Silksong (24-09-2025 15:08:51)
+[Info   :   BepInEx] Running under Unity vUnknown (post-2017)
+[Info   :   BepInEx] CLR runtime version: 4.0.30319.42000
+[Info   :   BepInEx] Supports SRE: True
+[Info   :   BepInEx] System platform: Bits64, iOS
+[Message:   BepInEx] Preloader started
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.23.3]
+[Info   :   BepInEx] Loaded 1 patcher method from [Isolation 0.0.0.0]
+[Info   :   BepInEx] 2 patcher plugins loaded
+[Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]
+[Info   :   BepInEx] Patching [Assembly-CSharp] with [SilkIsolation]
+[Message:   BepInEx] Preloader finished
+[Info   :   BepInEx] Detected Unity version: v6000.0.50f1-uum-100966-branch1
+[Message:   BepInEx] Chainloader ready
+[Message:   BepInEx] Chainloader started
+[Info   :   BepInEx] 1 plugin to load
+[Info   :   BepInEx] Loading [Silksong LAN Co-op 3.4.0]
+[Info   :Silksong LAN Co-op] LAN initialized successfully. User: Player db9d
+[Message:   BepInEx] Chainloader startup complete
+[Info   :Silksong LAN Co-op] [SceneHost] Player 2 entered Pre_Menu_Loader
+[Info   :Silksong LAN Co-op] [SceneHost] Player 2 entered Pre_Menu_Intro
+[Info   :Silksong LAN Co-op] [SceneHost] Player 2 entered Menu_Title
+[Info   :Silksong LAN Co-op] [SceneHost] Player 2 entered Bellway_08
+[Info   :Silksong LAN Co-op] Lobby created: 1
+[Info   :Silksong LAN Co-op] Leaving Lobby: 1
+[Info   :Silksong LAN Co-op] Left Lobby and cleaned up local state.
+[Info   :Silksong LAN Co-op] Lobby created: 1
+[Info   :Silksong LAN Co-op] Entered Lobby: 1
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] Partner clone created (scene-aware).
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_03 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_03 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_35 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_35 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_35 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_35 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_35 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_35 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Coral_03
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_03 last entrant updated → 2
+[Info   :Silksong LAN Co-op] Partner clone created (scene-aware).
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Coral_32
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_32 last entrant updated → 2
+[Info   :Silksong LAN Co-op] Partner clone created (scene-aware).
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Coral_03
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Bellway_08
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Coral_03
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Coral_03 last entrant updated → 2
+[Info   :Silksong LAN Co-op] Partner clone created (scene-aware).
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Bellway_08
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] Partner clone created (scene-aware).
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_08 last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Cinematic_Stag_travel
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Bellway_City
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Cinematic_Stag_travel last entrant updated → 2
+[Info   :Silksong LAN Co-op] [SceneHost] Scene Bellway_City last entrant updated → 2
+[Info   :Silksong LAN Co-op] Partner clone created (scene-aware).
+[Info   :Silksong LAN Co-op] [SceneHost] Player 1 entered Bellway_08
+[Info   :Silksong LAN Co-op] [Sync] Force-sent PlayerState
+[Info   :Silksong LAN Co-op] Leaving Lobby: 1
+[Info   :Silksong LAN Co-op] Left Lobby and cleaned up local state.
+[Info   :Silksong LAN Co-op] [SceneHost] Player 2 entered Quit_To_Menu
+[Info   :Silksong LAN Co-op] [SceneHost] Player 2 entered Menu_Title
